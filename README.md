@@ -21,8 +21,9 @@ Copy this file and whale-banner.png to the public Chengeeker/Chengeeker reposito
 | 项目 | 简介 |
 | --- | --- |
 | [Hinge](https://github.com/Chengeeker/Hinge) | Android 与 Windows 跨设备工作台，支持设备发现、会话、文件传输和轻量工作区数据查看 |
-| [Review](https://github.com/Chengeeker/Review) | 基于 Flutter 的第三方动态资讯与信息流客户端 |
-| [Lurk](https://github.com/Chengeeker/Lurk) | 基于 Flutter 的主题论坛与网络社区浏览应用 |
+| [WebAlbum](https://github.com/Chengeeker/WebAlbum) | A webdev player built on Lucent UI |
+| [KnowledgeExplorer](https://github.com/Chengeeker/KnowledgeExplorer) | 给小朋友设计的覆盖各领域的百科益智教学答题小游戏 |
+| [MathPlanet](https://github.com/Chengeeker/MathPlanet) | 给小朋友设计的数学教学益智答题小游戏 |
 
 <p align="center">
   <sub>🌊 欢迎从上面的项目开始逛。</sub>
