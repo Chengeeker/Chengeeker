@@ -22,7 +22,7 @@ Copy this file and whale-banner.png to the public Chengeeker/Chengeeker reposito
 | --- | --- |
 | [Hinge](https://github.com/Chengeeker/Hinge) | Android 与 Windows 跨设备工作台，支持设备发现、会话、文件传输和轻量工作区数据查看 |
 | [WebAlbum](https://github.com/Chengeeker/WebAlbum) | A webdev player built on Lucent UI |
-| [KnowledgeExplorer](https://github.com/Chengeeker/KnowledgeExplorer) | 给小朋友设计的覆盖各领域的百科益智教学答题小游戏 |
+| [ReviewX](https://github.com/Chengeeker/ReviewX) | An Android reading app with timelines, conversations, and media browsing. |
 | [MathPlanet](https://github.com/Chengeeker/MathPlanet) | 给小朋友设计的数学教学益智答题小游戏 |
 
 <p align="center">
