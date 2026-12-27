@@ -11,7 +11,7 @@ Copy this file and whale-banner.png to the public Chengeeker/Chengeeker reposito
 
 <p align="center">
   <strong>把日常的小麻烦，做成顺手的小工具。</strong><br />
-  Android & Windows · Flutter 应用 · 开源工具
+  Android & Windows · Jetpack Compose 应用 · 开源工具
 </p>
 
 ---
